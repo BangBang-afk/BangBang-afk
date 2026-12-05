@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4429,100:26a641&height=180&section=header&text=BANGBANG-AFK&fontSize=42&fontColor=39d353&fontAlignY=38&desc=Full-Stack%20Software%20Engineer&descAlignY=60" alt="BANGBANG-AFK — Full-Stack Software Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4429,100:26a641&height=180&section=header&text=BANGBANG-AFK&fontSize=42&fontColor=39d353&fontAlignY=38&desc=Forward%20Deployed%20Engineer&descAlignY=60" alt="BANGBANG-AFK — Forward Deployed Engineer" width="100%" />
 
 <!-- GitHub profile avatar: GitHub redirects this URL to the current profile photo -->
 <img src="https://github.com/BangBang-afk.png?size=160" alt="Shubang Srivatsa's GitHub profile photo" width="120" />
@@ -15,7 +15,7 @@
 
 ### `> whoami`
 
-Hi, I'm **Shubang Srivatsa** (`@bangbang-afk`) — a software engineer building end-to-end applications across the full stack, from backend systems and automation to modern web interfaces.
+Hi, I'm **Shubang Srivatsa** (`@bangbang-afk`) — a forward deployed engineer delivering end-to-end applications and custom solutions across backend systems, automation, and modern interfaces.
 
 - 🔭 Shipping across **6 public repositories**
 - ⚡ Working end-to-end across **backend logic, frontend interfaces, and tooling**
