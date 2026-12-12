@@ -17,24 +17,14 @@
 
 Hi, I'm **Shubang Srivatsa** (`@bangbang-afk`) — a forward deployed engineer delivering end-to-end applications and custom solutions across backend systems, automation, and modern interfaces.
 
-- 🔭 Shipping across **6 public repositories**
+- 🔭 Shipping across **8 original public repositories**
 - ⚡ Working end-to-end across **backend logic, frontend interfaces, and tooling**
-- 📊 **94 contributions** logged this year
+- 📊 See the live GitHub activity and language stats below
 - 📫 Reach me on GitHub: [@BangBang-afk](https://github.com/BangBang-afk)
 
 ---
 
 ### `> language_stack`
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-41%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 41%" />
-  <img src="https://img.shields.io/badge/TypeScript-30%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 30%" />
-  <img src="https://img.shields.io/badge/JavaScript-13%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 13%" />
-  <img src="https://img.shields.io/badge/HTML5-3%25-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 3%" />
-  <img src="https://img.shields.io/badge/CSS3-1%25-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 1%" />
-</div>
-
-<br/>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BangBang-afk&layout=compact&theme=github_dark&hide_border=true&title_color=39d353&text_color=c9d1d9&bg_color=0d1117" alt="Most used languages" height="165" />
